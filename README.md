@@ -27,6 +27,7 @@ docker compose up --build --wait
 
 - [时点特征与输入契约](docs/feature-visibility.md)
 - [事件水位与快照修订](docs/sample-exports.md)
+- [上月复盘重放与汇总版本](docs/monthly-review.md)
 - [HTTP](docs/http.md)
 - [持久化](docs/persistence.md)
 - [恢复](docs/recovery.md)
